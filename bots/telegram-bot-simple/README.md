@@ -4,8 +4,8 @@
 
 ```bash
 # 1. Clone
-git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
-cd ~/gooddee-ai/bots/telegram-bot-simple
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
+cd ~/Opencode-Telegram-Big-Pickle/bots/telegram-bot-simple
 
 # 2. Install
 pip3 install -r requirements.txt
@@ -67,7 +67,7 @@ Description=GoodDee Telegram Bot
 [Service]
 Type=simple
 User=YOUR_USER
-WorkingDirectory=/home/YOUR_USER/gooddee-ai/bots/telegram-bot-simple
+WorkingDirectory=/home/YOUR_USER/Opencode-Telegram-Big-Pickle/bots/telegram-bot-simple
 ExecStart=/usr/bin/python3 gooddee_bot.py
 Restart=always
 

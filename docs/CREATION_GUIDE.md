@@ -60,8 +60,8 @@ Markdown + MCP Memory
 
 ```bash
 # Clone skills
-git clone https://github.com/nattagid/gooddee-ai.git
-cd gooddee-ai
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git
+cd Opencode-Telegram-Big-Pickle
 
 # Copy skills
 cp -r config/skills/* ~/.claude/skills/
@@ -181,14 +181,14 @@ touch ~/.claude/session-learnings.log
 
 ```bash
 # 1. Clone repo
-git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
 
 # 2. Copy everything
-cp -r ~/gooddee-ai/* ~/.claude/
-cp ~/gooddee-ai/CLAUDE.md ~/.claude/
+cp -r ~/Opencode-Telegram-Big-Pickle/* ~/.claude/
+cp ~/Opencode-Telegram-Big-Pickle/CLAUDE.md ~/.claude/
 
 # 3. Setup Telegram
-cd ~/gooddee-ai/bots/telegram-bot
+cd ~/Opencode-Telegram-Big-Pickle/bots/telegram-bot
 npm install
 cp .env.example .env
 # แก้ไข .env ด้วย BOT_TOKEN ของคุณ
@@ -235,7 +235,7 @@ crontab -l
 
 ## 📚 Resources
 
-- GoodDee GitHub: https://github.com/nattagid/gooddee-ai
+- GoodDee GitHub: https://github.com/nattagid/Opencode-Telegram-Big-Pickle
 - Claude Code: https://docs.anthropic.com
 - Telegram Bot API: https://core.telegram.org/bots/api
 

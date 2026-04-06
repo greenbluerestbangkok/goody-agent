@@ -13,17 +13,17 @@
 
 ```bash
 # 1. Clone repo
-git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
 
 # 2. รัน setup script
-chmod +x ~/gooddee-ai/clone.sh
-~/gooddee-ai/clone.sh
+chmod +x ~/Opencode-Telegram-Big-Pickle/clone.sh
+~/Opencode-Telegram-Big-Pickle/clone.sh
 
 # 3. ตั้งค่า API keys
 nano ~/.claude/.env
 
 # 4. รัน bot
-cd ~/gooddee-ai/bots/telegram-bot-simple
+cd ~/Opencode-Telegram-Big-Pickle/bots/telegram-bot-simple
 python3 gooddee_bot.py
 ```
 
@@ -62,17 +62,17 @@ python3 gooddee_bot.py
 
 ```bash
 # 1. Clone repo
-git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
 
 # 2. Run setup script
-chmod +x ~/gooddee-ai/clone.sh
-~/gooddee-ai/clone.sh
+chmod +x ~/Opencode-Telegram-Big-Pickle/clone.sh
+~/Opencode-Telegram-Big-Pickle/clone.sh
 
 # 3. Configure API keys
 nano ~/.claude/.env
 
 # 4. Run bot
-cd ~/gooddee-ai/bots/telegram-bot-simple
+cd ~/Opencode-Telegram-Big-Pickle/bots/telegram-bot-simple
 python3 gooddee_bot.py
 ```
 
@@ -119,7 +119,7 @@ python3 gooddee_bot.py
 ## 📁 Project Structure
 
 ```
-gooddee-ai/
+Opencode-Telegram-Big-Pickle/
 ├── clone.sh                      # 🚀 One-command setup
 ├── CLAUDE.md                     # AI Constitution (Bilingual)
 ├── README.md                     # This file

@@ -112,8 +112,8 @@ CMD ["npm", "start"]
 
 ```bash
 # Clone repo
-git clone https://github.com/nattagid/gooddee-ai.git
-cd gooddee-ai/bots/telegram-bot
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git
+cd Opencode-Telegram-Big-Pickle/bots/telegram-bot
 
 # Install & run
 npm install

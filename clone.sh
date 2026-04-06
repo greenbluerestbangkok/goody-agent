@@ -44,11 +44,11 @@ echo ""
 # Step 2: Clone repository
 echo -e "${YELLOW}Step 2: Cloning GoodDee...${NC}"
 
-if [ -d "~/gooddee-ai" ]; then
+if [ -d "~/Opencode-Telegram-Big-Pickle" ]; then
     echo "⚠️ Directory exists, updating..."
-    cd ~/gooddee-ai && git pull
+    cd ~/Opencode-Telegram-Big-Pickle && git pull
 else
-    git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
+    git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
 fi
 
 echo -e "${GREEN}✓ Cloned${NC}"
@@ -57,7 +57,7 @@ echo ""
 # Step 3: Install dependencies
 echo -e "${YELLOW}Step 3: Installing dependencies...${NC}"
 
-cd ~/gooddee-ai
+cd ~/Opencode-Telegram-Big-Pickle
 
 # Node packages
 npm install 2>/dev/null || true
@@ -122,7 +122,7 @@ echo "=========================================="
 echo ""
 echo "Next steps:"
 echo "1. Edit ~/.claude/.env with your API keys"
-echo "2. Run: cd ~/gooddee-ai && npm start"
+echo "2. Run: cd ~/Opencode-Telegram-Big-Pickle && npm start"
 echo "3. Start chatting with your bot on Telegram!"
 echo ""
-echo "Documentation: https://github.com/nattagid/gooddee-ai"
+echo "Documentation: https://github.com/nattagid/Opencode-Telegram-Big-Pickle"
