@@ -1,4 +1,4 @@
-# GoodDee AI 🤖
+# Goody Agent 🤖
 
 > ตั้งค่าง่าย ใช้งานได้ทันที | Easy Setup, Ready to Use | Clone & Go
 
