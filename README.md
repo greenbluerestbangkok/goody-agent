@@ -1,118 +1,82 @@
 # Goody Agent 🤖
 
-> ตั้งค่าง่าย ใช้งานได้ทันที | Easy Setup, Ready to Use | Clone & Go
+> AI Assistant พร้อมใช้ ขับเคลื่อนด้วย Big-Pickle | Powered by OpenCode
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/Version-1.0.0-blue)]()
+[![OpenCode](https://img.shields.io/badge/OpenCode-Big--Pickle-blue)]()
 
 ---
 
 ## 🇹🇭 ภาษาไทย
 
-### 🚀 เริ่มต้นใช้งาน (Clone & Run)
+### 🚀 เริ่มต้นใช้งาน (OpenCode CLI)
 
 ```bash
-# 1. Clone repo
-git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
+# 1. ติดตั้ง OpenCode CLI
+npm install -g opencode-cli
 
-# 2. รัน setup script
-chmod +x ~/Opencode-Telegram-Big-Pickle/clone.sh
-~/Opencode-Telegram-Big-Pickle/clone.sh
+# 2. Clone setup files
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/.goody-agent
 
-# 3. ตั้งค่า API keys
-nano ~/.claude/.env
+# 3. Copy config ไปยัง OpenCode
+cp ~/.goody-agent/CLAUDE.md ~/.claude/CLAUDE.md
+cp -r ~/.goody-agent/config/skills/* ~/.claude/skills/
+cp -r ~/.goody-agent/knowledge ~/.claude/
 
-# 4. รัน bot
-cd ~/Opencode-Telegram-Big-Pickle/bots/telegram-bot-simple
-python3 gooddee_bot.py
+# 4. เริ่มใช้งาน
+opencode "ช่วยเขียน Python"
 ```
 
 ### 📦 มีอะไรบ้าง
 
 | ส่วน | คำอธิบาย |
 |------|----------|
-| `CLAUDE.md` | รัฐธรรมนูญ AI |
+| `CLAUDE.md` | รัฐธรรมนูญ AI (Personality, Rules) |
 | `skills/` | 50+ skills พร้อมใช้ |
 | `knowledge/` | Knowledge base + workflows |
-| `bots/` | Telegram bots |
-| `docs/` | คู่มือฉบับเต็ม |
-
-### 🔧 วิธีตั้งค่า
-
-**1. Telegram Bot Token:**
-```
-1. เปิด Telegram → ค้นหา @BotFather
-2. ส่ง /newbot
-3. ตั้งชื่อ bot
-4. รับ BOT_TOKEN
-```
-
-**2. Claude API Key:**
-```
-1. ไปที่ https://console.anthropic.com/
-2. API Keys → Create Key
-3. คัดลอก key
-```
+| `scripts/` | Automation scripts |
 
 ---
 
 ## 🇬🇧 English
 
-### 🚀 Quick Start
+### 🚀 Quick Start (OpenCode CLI)
 
 ```bash
-# 1. Clone repo
-git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/Opencode-Telegram-Big-Pickle
+# 1. Install OpenCode CLI
+npm install -g opencode-cli
 
-# 2. Run setup script
-chmod +x ~/Opencode-Telegram-Big-Pickle/clone.sh
-~/Opencode-Telegram-Big-Pickle/clone.sh
+# 2. Clone setup files
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/.goody-agent
 
-# 3. Configure API keys
-nano ~/.claude/.env
+# 3. Copy config to OpenCode
+cp ~/.goody-agent/CLAUDE.md ~/.claude/CLAUDE.md
+cp -r ~/.goody-agent/config/skills/* ~/.claude/skills/
+cp -r ~/.goody-agent/knowledge ~/.claude/
 
-# 4. Run bot
-cd ~/Opencode-Telegram-Big-Pickle/bots/telegram-bot-simple
-python3 gooddee_bot.py
+# 4. Start using
+opencode "help me write Python"
 ```
 
 ### 📦 What's Included
 
 | Component | Description |
 |-----------|-------------|
-| `CLAUDE.md` | AI Constitution |
+| `CLAUDE.md` | AI Constitution (Personality, Rules) |
 | `skills/` | 50+ ready-to-use skills |
 | `knowledge/` | Knowledge base + workflows |
-| `bots/` | Telegram bots |
-| `docs/` | Full documentation |
-
-### 🔧 Setup Guide
-
-**1. Telegram Bot Token:**
-```
-1. Open Telegram → Search @BotFather
-2. Send /newbot
-3. Name your bot
-4. Get BOT_TOKEN
-```
-
-**2. Claude API Key:**
-```
-1. Go to https://console.anthropic.com/
-2. API Keys → Create Key
-3. Copy the key
-```
+| `scripts/` | Automation scripts |
 
 ---
 
 ## 🎯 Features | ฟีเจอร์
 
-- ✅ **Multi-AI** — Claude, Gemini, Qwen
+- ✅ **Big-Pickle Model** — AI ขับเคลื่อนด้วย OpenCode
+- ✅ **ไม่ต้องมี API Key** — ใช้งานได้เลยหลังติดตั้ง
 - ✅ **Bilingual** — ภาษาไทย + English
 - ✅ **50+ Skills** — Office, creative, dev, AI
-- ✅ **Telegram Bot** — Chat via Telegram
-- ✅ **Memory System** — Learns and remembers
-- ✅ **Automation** — Cron jobs, scripts
+- ✅ **Memory System** — จำและเรียนรู้ได้
+- ✅ **Automation** — Scripts, workflows
 
 ---
 
@@ -120,80 +84,93 @@ python3 gooddee_bot.py
 
 ```
 Opencode-Telegram-Big-Pickle/
-├── clone.sh                      # 🚀 One-command setup
-├── CLAUDE.md                     # AI Constitution (Bilingual)
+├── CLAUDE.md                     # AI Constitution (Personality)
 ├── README.md                     # This file
 ├── config/
 │   └── skills/                   # 50+ skills
 │       ├── docx/ pdf/ pptx/ xlsx/
-│       ├── gemini/ qwen/
+│       ├── ship/ parallel/ self-improve/
 │       └── ...
-├── bots/
-│   └── telegram-bot-simple/      # Ready-to-run bot
-│       ├── gooddee_bot.py
-│       └── requirements.txt
-├── scripts/                      # Automation
+├── scripts/                      # Automation scripts
+│   ├── daily-standup.sh
+│   └── auto-learn.sh
 ├── knowledge/                    # Knowledge base
+│   ├── SKILL_INDEX.md
+│   ├── workflows/
+│   └── patterns/
 └── docs/                         # Documentation
 ```
 
 ---
 
-## 🎮 Bot Commands | คำสั่ง Bot
+## 🔧 Setup Details | รายละเอียดการตั้งค่า
 
-| Command | Description | คำอธิบาย |
-|---------|-------------|----------|
-| `/start` | Start bot | เริ่มต้น |
-| `/help` | Show help | แสดง help |
-| `/ai <message>` | Ask AI | ถาม AI |
-| `/claude <message>` | Use Claude | ใช้ Claude |
-| `/gemini <message>` | Use Gemini | ใช้ Gemini |
+### OpenCode CLI Installation
+
+**macOS/Linux:**
+```bash
+npm install -g opencode-cli
+```
+
+**Windows:**
+```bash
+npm install -g opencode-cli
+```
+
+### Clone & Setup
+
+```bash
+# Clone repo
+git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/.goody-agent
+
+# Copy AI Constitution
+cp ~/.goody-agent/CLAUDE.md ~/.claude/CLAUDE.md
+
+# Copy Skills
+mkdir -p ~/.claude/skills
+cp -r ~/.goody-agent/config/skills/* ~/.claude/skills/
+
+# Copy Knowledge Base
+cp -r ~/.goody-agent/knowledge ~/.claude/
+```
+
+### Usage | วิธีใช้งาน
+
+```bash
+# ถาม AI ทั่วไป
+opencode "เขียนโค้ด Python ส่ง email"
+
+# สร้างโปรเจค
+opencode "สร้าง Next.js app"
+
+# ใช้ skill
+opencode "/ship commit message"
+
+# ดู skills ทั้งหมด
+opencode "/learn"
+```
 
 ---
 
-## 🛠️ Customization | การปรับแต่ง
+## 🛠️ Skills | ทักษะพร้อมใช้
 
-### เปลี่ยน Personality | Change Personality
-Edit `bots/telegram-bot-simple/gooddee_bot.py`:
-```python
-system = """You are [Your Name], ..."""
-```
-
-### เพิ่ม Skills | Add Skills
-```bash
-cp my-custom-skill/ ~/.claude/skills/
-```
-
----
-
-## 🌐 Deploy Online | Deploy ขึ้น Server
-
-### Railway (Free tier)
-```bash
-# Fork → Connect GitHub → Set env vars → Deploy
-```
-
-### Render
-```bash
-# Create Web Service → Connect repo
-# Start command: python3 bots/telegram-bot-simple/gooddee_bot.py
-```
-
-### VPS/Docker
-```bash
-docker build -t gooddee .
-docker run -d --env-file .env gooddee
-```
+| Category | Skills |
+|----------|--------|
+| **Development** | ship, parallel, self-improve, mcp-builder, frontend-design |
+| **Office** | docx, pdf, pptx, xlsx |
+| **AI/Tech** | gemini, watch, deep-research |
+| **Productivity** | standup, schedule, feel, recap |
+| **Creative** | algorithmic-art, canvas-design |
 
 ---
 
 ## 📚 Documentation | เอกสาร
 
-| Doc | Description | คำอธิบาย |
-|-----|-------------|----------|
-| [CREATION_GUIDE.md](docs/CREATION_GUIDE.md) | Step-by-step guide | คู่มือสร้าง step-by-step |
-| [SKILLS.md](docs/SKILLS.md) | All skills | Skills ทั้งหมด |
-| [TELEGRAM.md](docs/TELEGRAM.md) | Telegram setup | วิธีตั้งค่า Telegram |
+| Doc | Description |
+|-----|-------------|
+| [CLAUDE.md](CLAUDE.md) | AI Constitution — Personality & Rules |
+| [SKILLS.md](docs/SKILLS.md) | All skills reference |
+| [KNOWLEDGE](knowledge/) | Knowledge base |
 
 ---
 
@@ -211,9 +188,8 @@ docker run -d --env-file .env gooddee
 Built with ❤️ by [nattagid](https://github.com/nattagid)
 
 Powered by:
-- [Claude](https://claude.ai) — Anthropic
-- [Gemini](https://gemini.google.com) — Google
-- [Telegram](https://telegram.org) — Bot Platform
+- [OpenCode](https://opencode.ai) — Big-Pickle Model
+- [Anthropic](https://claude.ai) — Claude
 
 ---
 
