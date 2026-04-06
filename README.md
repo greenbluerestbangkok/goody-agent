@@ -9,7 +9,7 @@
 
 ## 🇹🇭 ภาษาไทย
 
-### 🚀 เริ่มต้นใช้งาน (OpenCode CLI)
+### 🚀 เริ่มต้นใช้งาน
 
 ```bash
 # 1. ติดตั้ง OpenCode CLI
@@ -18,7 +18,7 @@ npm install -g opencode-cli
 # 2. Clone setup files
 git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/.goody-agent
 
-# 3. Copy config ไปยัง OpenCode
+# 3. Copy config
 cp ~/.goody-agent/CLAUDE.md ~/.claude/CLAUDE.md
 cp -r ~/.goody-agent/config/skills/* ~/.claude/skills/
 cp -r ~/.goody-agent/knowledge ~/.claude/
@@ -27,20 +27,11 @@ cp -r ~/.goody-agent/knowledge ~/.claude/
 opencode "ช่วยเขียน Python"
 ```
 
-### 📦 มีอะไรบ้าง
-
-| ส่วน | คำอธิบาย |
-|------|----------|
-| `CLAUDE.md` | รัฐธรรมนูญ AI (Personality, Rules) |
-| `skills/` | 50+ skills พร้อมใช้ |
-| `knowledge/` | Knowledge base + workflows |
-| `scripts/` | Automation scripts |
-
 ---
 
 ## 🇬🇧 English
 
-### 🚀 Quick Start (OpenCode CLI)
+### 🚀 Quick Start
 
 ```bash
 # 1. Install OpenCode CLI
@@ -49,7 +40,7 @@ npm install -g opencode-cli
 # 2. Clone setup files
 git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/.goody-agent
 
-# 3. Copy config to OpenCode
+# 3. Copy config
 cp ~/.goody-agent/CLAUDE.md ~/.claude/CLAUDE.md
 cp -r ~/.goody-agent/config/skills/* ~/.claude/skills/
 cp -r ~/.goody-agent/knowledge ~/.claude/
@@ -58,25 +49,38 @@ cp -r ~/.goody-agent/knowledge ~/.claude/
 opencode "help me write Python"
 ```
 
-### 📦 What's Included
-
-| Component | Description |
-|-----------|-------------|
-| `CLAUDE.md` | AI Constitution (Personality, Rules) |
-| `skills/` | 50+ ready-to-use skills |
-| `knowledge/` | Knowledge base + workflows |
-| `scripts/` | Automation scripts |
-
 ---
 
 ## 🎯 Features | ฟีเจอร์
 
 - ✅ **Big-Pickle Model** — AI ขับเคลื่อนด้วย OpenCode
-- ✅ **ไม่ต้องมี API Key** — ใช้งานได้เลยหลังติดตั้ง
+- ✅ **ไม่ต้องมี API Key** — ใช้งานได้เลย
 - ✅ **Bilingual** — ภาษาไทย + English
 - ✅ **50+ Skills** — Office, creative, dev, AI
 - ✅ **Memory System** — จำและเรียนรู้ได้
-- ✅ **Automation** — Scripts, workflows
+- ✅ **Telegram Bot** — คุยผ่าน Telegram ได้
+
+---
+
+## 💬 ใช้งานผ่าน Telegram (Optional)
+
+ถ้าอยากคุยกับ AI ผ่าน Telegram:
+
+```bash
+# Terminal 1: รัน OpenCode Server
+opencode serve
+
+# Terminal 2: รัน Telegram Bot
+cd ~/.goody-agent/bots/opencode-telegram-bot
+pip install -r requirements.txt
+python3 opencode_telegram_bot.py
+```
+
+**ต้องมี:**
+1. OpenCode CLI ติดตั้ง
+2. Telegram Bot Token (จาก @BotFather)
+
+📖 [ดูคู่มือ Telegram](bots/opencode-telegram-bot/README.md)
 
 ---
 
@@ -84,60 +88,49 @@ opencode "help me write Python"
 
 ```
 Opencode-Telegram-Big-Pickle/
-├── CLAUDE.md                     # AI Constitution (Personality)
+├── CLAUDE.md                     # AI Constitution
 ├── README.md                     # This file
 ├── config/
 │   └── skills/                   # 50+ skills
 │       ├── docx/ pdf/ pptx/ xlsx/
 │       ├── ship/ parallel/ self-improve/
 │       └── ...
+├── bots/
+│   └── opencode-telegram-bot/   # Telegram Bot
+│       ├── opencode_telegram_bot.py
+│       └── requirements.txt
 ├── scripts/                      # Automation scripts
-│   ├── daily-standup.sh
-│   └── auto-learn.sh
 ├── knowledge/                    # Knowledge base
-│   ├── SKILL_INDEX.md
-│   ├── workflows/
-│   └── patterns/
 └── docs/                         # Documentation
 ```
 
 ---
 
-## 🔧 Setup Details | รายละเอียดการตั้งค่า
+## 🔧 Setup Details
 
-### OpenCode CLI Installation
+### OpenCode CLI
 
-**macOS/Linux:**
 ```bash
-npm install -g opencode-cli
-```
-
-**Windows:**
-```bash
+# macOS/Linux/Windows
 npm install -g opencode-cli
 ```
 
 ### Clone & Setup
 
 ```bash
-# Clone repo
+# Clone
 git clone https://github.com/nattagid/Opencode-Telegram-Big-Pickle.git ~/.goody-agent
 
-# Copy AI Constitution
+# Copy config
 cp ~/.goody-agent/CLAUDE.md ~/.claude/CLAUDE.md
-
-# Copy Skills
-mkdir -p ~/.claude/skills
 cp -r ~/.goody-agent/config/skills/* ~/.claude/skills/
-
-# Copy Knowledge Base
 cp -r ~/.goody-agent/knowledge ~/.claude/
 ```
 
-### Usage | วิธีใช้งาน
+### Usage
 
 ```bash
-# ถาม AI ทั่วไป
+# ถาม AI
 opencode "เขียนโค้ด Python ส่ง email"
 
 # สร้างโปรเจค
@@ -145,9 +138,6 @@ opencode "สร้าง Next.js app"
 
 # ใช้ skill
 opencode "/ship commit message"
-
-# ดู skills ทั้งหมด
-opencode "/learn"
 ```
 
 ---
@@ -164,17 +154,18 @@ opencode "/learn"
 
 ---
 
-## 📚 Documentation | เอกสาร
+## 📚 Documentation
 
 | Doc | Description |
 |-----|-------------|
-| [CLAUDE.md](CLAUDE.md) | AI Constitution — Personality & Rules |
-| [SKILLS.md](docs/SKILLS.md) | All skills reference |
+| [CLAUDE.md](CLAUDE.md) | AI Constitution |
+| [Telegram Bot](bots/opencode-telegram-bot/README.md) | Telegram setup guide |
+| [SKILLS.md](docs/SKILLS.md) | All skills |
 | [KNOWLEDGE](knowledge/) | Knowledge base |
 
 ---
 
-## 🤝 Contributing | การมีส่วนร่วม
+## 🤝 Contributing
 
 1. Fork repo
 2. Create feature branch
@@ -195,8 +186,8 @@ Powered by:
 
 ## 📄 License
 
-MIT License — Use it, modify it, build on it!
+MIT License
 
 ---
 
-**⭐ Star this repo if it's useful! | ถ้าชอบ กด Star ให้หน่อยนะ!**
+**⭐ Star this repo if it's useful!**
