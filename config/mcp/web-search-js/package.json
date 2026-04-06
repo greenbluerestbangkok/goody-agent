@@ -1,0 +1,15 @@
+{
+  "name": "web-search-mcp",
+  "version": "1.0.0",
+  "description": "Web search MCP server for OpenCode",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "cheerio": "^1.0.0",
+    "node-fetch": "^3.3.0"
+  }
+}
