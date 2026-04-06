@@ -1,16 +1,70 @@
 # GoodDee AI 🤖
 
-> ตั้งค่าง่าย ใช้งานได้ทันที | Clone & Go
+> ตั้งค่าง่าย ใช้งานได้ทันที | Easy Setup, Ready to Use | Clone & Go
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blue)]()
 
-## 🚀 Quick Start (Clone & Run)
+---
+
+## 🇹🇭 ภาษาไทย
+
+### 🚀 เริ่มต้นใช้งาน (Clone & Run)
 
 ```bash
-# 1. Clone
+# 1. Clone repo
 git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
 
-# 2. Setup (auto-installs everything)
+# 2. รัน setup script
+chmod +x ~/gooddee-ai/clone.sh
+~/gooddee-ai/clone.sh
+
+# 3. ตั้งค่า API keys
+nano ~/.claude/.env
+
+# 4. รัน bot
+cd ~/gooddee-ai/bots/telegram-bot-simple
+python3 gooddee_bot.py
+```
+
+### 📦 มีอะไรบ้าง
+
+| ส่วน | คำอธิบาย |
+|------|----------|
+| `CLAUDE.md` | รัฐธรรมนูญ AI |
+| `skills/` | 50+ skills พร้อมใช้ |
+| `knowledge/` | Knowledge base + workflows |
+| `bots/` | Telegram bots |
+| `docs/` | คู่มือฉบับเต็ม |
+
+### 🔧 วิธีตั้งค่า
+
+**1. Telegram Bot Token:**
+```
+1. เปิด Telegram → ค้นหา @BotFather
+2. ส่ง /newbot
+3. ตั้งชื่อ bot
+4. รับ BOT_TOKEN
+```
+
+**2. Claude API Key:**
+```
+1. ไปที่ https://console.anthropic.com/
+2. API Keys → Create Key
+3. คัดลอก key
+```
+
+---
+
+## 🇬🇧 English
+
+### 🚀 Quick Start
+
+```bash
+# 1. Clone repo
+git clone https://github.com/nattagid/gooddee-ai.git ~/gooddee-ai
+
+# 2. Run setup script
 chmod +x ~/gooddee-ai/clone.sh
 ~/gooddee-ai/clone.sh
 
@@ -22,30 +76,42 @@ cd ~/gooddee-ai/bots/telegram-bot-simple
 python3 gooddee_bot.py
 ```
 
-**✨ คนอื่นก็สามารถโคลนแล้วใช้ได้เลย!**
-
----
-
-## 📦 What's Included
+### 📦 What's Included
 
 | Component | Description |
 |-----------|-------------|
-| `CLAUDE.md` | รัฐธรรมนูญ AI (ภาษาไทย) |
-| `skills/` | 50+ skills พร้อมใช้ |
+| `CLAUDE.md` | AI Constitution |
+| `skills/` | 50+ ready-to-use skills |
 | `knowledge/` | Knowledge base + workflows |
-| `bots/` | Telegram bots (Python + scripts) |
-| `scripts/` | Automation scripts |
-| `docs/` | คู่มือฉบับเต็ม |
+| `bots/` | Telegram bots |
+| `docs/` | Full documentation |
+
+### 🔧 Setup Guide
+
+**1. Telegram Bot Token:**
+```
+1. Open Telegram → Search @BotFather
+2. Send /newbot
+3. Name your bot
+4. Get BOT_TOKEN
+```
+
+**2. Claude API Key:**
+```
+1. Go to https://console.anthropic.com/
+2. API Keys → Create Key
+3. Copy the key
+```
 
 ---
 
-## 🎯 Features
+## 🎯 Features | ฟีเจอร์
 
 - ✅ **Multi-AI** — Claude, Gemini, Qwen
-- ✅ **Thai Language** — ภาษาไทย native
+- ✅ **Bilingual** — ภาษาไทย + English
 - ✅ **50+ Skills** — Office, creative, dev, AI
-- ✅ **Telegram Bot** — คุยผ่าน Telegram ได้เลย
-- ✅ **Memory System** — จำและเรียนรู้ได้
+- ✅ **Telegram Bot** — Chat via Telegram
+- ✅ **Memory System** — Learns and remembers
 - ✅ **Automation** — Cron jobs, scripts
 
 ---
@@ -55,13 +121,12 @@ python3 gooddee_bot.py
 ```
 gooddee-ai/
 ├── clone.sh                      # 🚀 One-command setup
-├── CLAUDE.md                     # AI Constitution
-├── README.md
+├── CLAUDE.md                     # AI Constitution (Bilingual)
+├── README.md                     # This file
 ├── config/
-│   └── skills/                  # 50+ skills
-│       ├── docx/
-│       ├── pdf/
-│       ├── gemini/
+│   └── skills/                   # 50+ skills
+│       ├── docx/ pdf/ pptx/ xlsx/
+│       ├── gemini/ qwen/
 │       └── ...
 ├── bots/
 │   └── telegram-bot-simple/      # Ready-to-run bot
@@ -69,76 +134,39 @@ gooddee-ai/
 │       └── requirements.txt
 ├── scripts/                      # Automation
 ├── knowledge/                    # Knowledge base
-│   ├── SKILL_INDEX.md
-│   └── workflows/
-└── docs/
-    ├── CREATION_GUIDE.md
-    └── SKILLS.md
+└── docs/                         # Documentation
 ```
 
 ---
 
-## 🔧 Setup Guide
+## 🎮 Bot Commands | คำสั่ง Bot
 
-### 1. Telegram Bot Token
-
-```
-1. เปิด Telegram → ค้นหา @BotFather
-2. ส่ง /newbot
-3. ตั้งชื่อ bot
-4. รับ BOT_TOKEN
-```
-
-### 2. Claude API Key
-
-```
-1. ไปที่ https://console.anthropic.com/
-2. API Keys → Create Key
-3. คัดลอก key
-```
-
-### 3. Run
-
-```bash
-cd ~/gooddee-ai/bots/telegram-bot-simple
-cp .env.example .env
-nano .env  # ใส่ API keys
-python3 gooddee_bot.py
-```
+| Command | Description | คำอธิบาย |
+|---------|-------------|----------|
+| `/start` | Start bot | เริ่มต้น |
+| `/help` | Show help | แสดง help |
+| `/ai <message>` | Ask AI | ถาม AI |
+| `/claude <message>` | Use Claude | ใช้ Claude |
+| `/gemini <message>` | Use Gemini | ใช้ Gemini |
 
 ---
 
-## 🎮 Bot Commands
+## 🛠️ Customization | การปรับแต่ง
 
-| Command | Description |
-|---------|-------------|
-| `/start` | เริ่มต้น |
-| `/help` | แสดง help |
-| `/ai <ข้อความ>` | ถาม AI |
-| `/claude <ข้อความ>` | ใช้ Claude |
-| `/gemini <ข้อความ>` | ใช้ Gemini |
-
----
-
-## 🛠️ Customization
-
-### เปลี่ยน Personality
-แก้ไข `bots/telegram-bot-simple/gooddee_bot.py`:
+### เปลี่ยน Personality | Change Personality
+Edit `bots/telegram-bot-simple/gooddee_bot.py`:
 ```python
 system = """You are [Your Name], ..."""
 ```
 
-### เพิ่ม Skills
+### เพิ่ม Skills | Add Skills
 ```bash
 cp my-custom-skill/ ~/.claude/skills/
 ```
 
-### เปลี่ยน Bot Commands
-แก้ไข `gooddee_bot.py` → `handle_command()`
-
 ---
 
-## 🌐 Deploy Online
+## 🌐 Deploy Online | Deploy ขึ้น Server
 
 ### Railway (Free tier)
 ```bash
@@ -159,23 +187,22 @@ docker run -d --env-file .env gooddee
 
 ---
 
-## 📚 Documentation
+## 📚 Documentation | เอกสาร
 
-| Doc | Description |
-|-----|-------------|
-| [CREATION_GUIDE.md](docs/CREATION_GUIDE.md) | คู่มือสร้าง step-by-step |
-| [SKILLS.md](docs/SKILLS.md) | Skills ทั้งหมด |
-| [TELEGRAM.md](docs/TELEGRAM.md) | Telegram setup |
-| [bots/telegram-bot-simple/README.md](bots/telegram-bot-simple/README.md) | Bot setup |
+| Doc | Description | คำอธิบาย |
+|-----|-------------|----------|
+| [CREATION_GUIDE.md](docs/CREATION_GUIDE.md) | Step-by-step guide | คู่มือสร้าง step-by-step |
+| [SKILLS.md](docs/SKILLS.md) | All skills | Skills ทั้งหมด |
+| [TELEGRAM.md](docs/TELEGRAM.md) | Telegram setup | วิธีตั้งค่า Telegram |
 
 ---
 
-## 🤝 Contributing
+## 🤝 Contributing | การมีส่วนร่วม
 
 1. Fork repo
-2. สร้าง feature branch
+2. Create feature branch
 3. Commit & push
-4. สร้าง PR
+4. Create PR
 
 ---
 
@@ -192,8 +219,8 @@ Powered by:
 
 ## 📄 License
 
-MIT License — ใช้ได้เลย แก้ไขได้ สร้างต่อได้!
+MIT License — Use it, modify it, build on it!
 
 ---
 
-**⭐ Star this repo if it's useful!**
+**⭐ Star this repo if it's useful! | ถ้าชอบ กด Star ให้หน่อยนะ!**
